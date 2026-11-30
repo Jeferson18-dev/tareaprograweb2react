@@ -33,7 +33,7 @@ function RedesSociales(){
            <h2>Nuestras redes sociales</h2>
            <p className="xd">En tik tok:jefxd_14</p>
            <p className="xd">En instragram:jxfzon.java</p>
-           <img className="publi" src="../public/tiktok.jpg" alt="" />  
+           <img className="publi" src="/tiktok.jpg" alt="" />  
         </div>
     );
 }
@@ -41,22 +41,22 @@ function Grilla(){
     return(
         <div className="papa2">
             <div className="d1">
-                <img className="gridas" src="../public/ere.jpg" alt="" />
+                <img className="gridas" src="/ere.jpg" alt="" />
             </div>
             <div className="d2">
-                <img className="gridas" src="../public/gbg.jpg" alt="" />
+                <img className="gridas" src="/gbg.jpg" alt="" />
             </div>
             <div className="d3">
-                <img className="gridas" src="../public/klk.jpg" alt="" />
+                <img className="gridas" src="/klk.jpg" alt="" />
             </div>
             <div className="d4">
-                <img className="gridas" src="../public/klk.jpg" alt="" />
+                <img className="gridas" src="/klk.jpg" alt="" />
             </div>
             <div className="d5">
-                <img className="gridas" src="../public/gbg.jpg" alt="" />
+                <img className="gridas" src="/gbg.jpg" alt="" />
             </div>
             <div className="d6">
-                <img className="gridas" src="../public/ere.jpg" alt="" />
+                <img className="gridas" src="/ere.jpg" alt="" />
             </div>
             <h2>Grilla de imagenes</h2>
         </div>
@@ -146,13 +146,13 @@ function Pag1(){
                 <div id="carouselExample" class="carousel slide">
                 <div class="carousel-inner">
                     <div class="carousel-item active">
-                    <img src="../public/ere.jpg" class="d-block w-100 " alt="..."/>
+                    <img src="/ere.jpg" class="d-block w-100 " alt="..."/>
                     </div>
                     <div class="carousel-item">
-                    <img src="../public/gbg.jpg" class="d-block w-100 " alt="..."/>
+                    <img src="/gbg.jpg" class="d-block w-100 " alt="..."/>
                     </div>
                     <div class="carousel-item">
-                    <img src="../public/klk.jpg" class="d-block w-100 " alt="..."/>
+                    <img src="/klk.jpg" class="d-block w-100 " alt="..."/>
                     </div>
                 </div>
                 <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
@@ -243,7 +243,7 @@ function Pag4(){
                     </div>
                 </div>
                 </div>
-                <img className="publi" src="../public/pane.jpg" alt="" />
+                <img className="publi" src="/pane.jpg" alt="" />
             </div>
             <div className="c4">
                 <RedesSociales/>
